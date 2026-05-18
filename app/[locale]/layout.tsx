@@ -30,10 +30,14 @@ export default async function LocaleLayout({
     .sort((a, b) => a.localeCompare(b));
 
   return (
-    <NextIntlClientProvider messages={messages}>
-      <Header categories={categories} />
-      {children}
-      <Footer />
-    </NextIntlClientProvider>
+    <html lang={locale} suppressHydrationWarning>
+      <body className="antialiased">
+        <NextIntlClientProvider messages={messages}>
+          <Header categories={categories} />
+          {children}
+          <Footer />
+        </NextIntlClientProvider>
+      </body>
+    </html>
   );
 }
