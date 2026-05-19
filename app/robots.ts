@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin", "/auth/", "/guestbook"],
+      disallow: ["/admin", "/auth/", "/guestbook", "/en/guestbook", "/projects/print", "/en/projects/print"],
     },
     sitemap: "https://danistory.vercel.app/sitemap.xml",
   };
