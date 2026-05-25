@@ -69,7 +69,7 @@ export default function ProjectsPage() {
       label: "SIDE PROJECT",
       company: isEn ? "Personal Project" : "개인 프로젝트",
       period: isEn ? "2025 – Present" : "2025 – 현재",
-      slugs: ["danistory"],
+      slugs: ["danistory", "danshop"],
     },
   ];
 
