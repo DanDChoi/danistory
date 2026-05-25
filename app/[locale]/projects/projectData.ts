@@ -29,6 +29,7 @@ export type Project = {
   links?: {
     github?: string;
     youtube?: string;
+    demo?: string;
   };
 };
 
@@ -390,6 +391,69 @@ const projectsKo: Project[] = [
     ],
     links: {
       github: "https://github.com/DanDChoi/danistory",
+    },
+  },
+  {
+    slug: "danshop",
+    index: "02",
+    category: "사이드 프로젝트",
+    company: "개인 프로젝트",
+    companyPeriod: "2026.04 – 2026.05",
+    title: "Danshop",
+    period: "2026.04 – 2026.05",
+    type: "BACKEND",
+    typeStyle: "bg-indigo-50 text-indigo-800",
+    accentClass: "bg-indigo-500",
+    accentHex: "#6366F1",
+    summary:
+      "Spring Boot + JPA 기반 이커머스 백엔드를 처음부터 설계·구현한 포트폴리오 프로젝트입니다. Redis 캐싱, Docker 컨테이너화, GitHub Actions CI, Railway 배포까지 실무 수준의 인프라를 직접 구축했습니다.",
+    metrics: [
+      { value: "Redis", label: "세션·캐싱 적용" },
+      { value: "Docker", label: "컨테이너 배포" },
+      { value: "CI/CD", label: "GitHub Actions + Railway" },
+    ],
+    tech: ["Spring Boot", "Java", "JPA/Hibernate", "PostgreSQL", "Redis", "Docker", "GitHub Actions", "Railway", "Swagger"],
+    sections: [
+      {
+        title: "프로젝트 개요",
+        items: [
+          "실무 Spring MVC 경험을 기반으로, 현대적인 Spring Boot + JPA 스택으로 이커머스 백엔드를 처음부터 설계·인프라 구축·배포까지 구현.",
+          "회원가입/로그인, 상품 CRUD, 주문/결제 흐름, 성능 최적화, 예외 처리까지 단계별로 진행",
+          "Swagger UI를 통해 API 문서 확인 및 직접 테스트 가능",
+        ],
+      },
+      {
+        title: "인프라 / 배포",
+        items: [
+          "Dockerfile (eclipse-temurin:21 기반 멀티스테이지 빌드)로 이미지 경량화",
+          "docker-compose.yml로 Spring Boot + PostgreSQL + Redis 로컬 환경 통합 실행",
+          "GitHub Actions CI로 main 브랜치 푸시 시 자동 빌드 및 테스트",
+          "Railway에 Spring Boot 서버, PostgreSQL, Redis 서비스 각각 배포 및 연동",
+        ],
+      },
+      {
+        title: "기술 상세",
+        items: [
+          "Spring Boot + Spring Data JPA / Hibernate 기반 RESTful API 설계",
+          "PostgreSQL을 메인 DB로 사용, JPA 엔티티 설계 및 연관관계 매핑",
+          "Redis를 활용한 세션 관리 및 성능 최적화 (캐싱)",
+          "Swagger (springdoc-openapi)를 통한 API 문서 자동화",
+          "전역 예외 처리 및 공통 응답 포맷 설계",
+        ],
+      },
+      {
+        title: "배운 점",
+        items: [
+          "실무에서 사용하던 Spring MVC → Spring Boot로 전환하며 자동 설정 및 내장 서버 구조 이해",
+          "Docker와 docker-compose를 직접 구성하며 컨테이너 기반 개발 환경 구축 경험",
+          "Railway를 통해 클라우드 배포 전 과정(서버 + DB + 캐시) 직접 경험",
+          "GitHub Actions CI 파이프라인 설계로 자동화 배포 흐름 학습",
+        ],
+      },
+    ],
+    links: {
+      github: "https://github.com/DanDChoi/danshop",
+      demo: "https://danshop-production.up.railway.app/swagger-ui/index.html",
     },
   },
   {
@@ -794,6 +858,69 @@ const projectsEn: Project[] = [
     ],
     links: {
       github: "https://github.com/DanDChoi/danistory",
+    },
+  },
+  {
+    slug: "danshop",
+    index: "02",
+    category: "Side Project",
+    company: "Personal Project",
+    companyPeriod: "2026.04 – 2026.05",
+    title: "Danshop",
+    period: "2026.04 – 2026.05",
+    type: "BACKEND",
+    typeStyle: "bg-indigo-50 text-indigo-800",
+    accentClass: "bg-indigo-500",
+    accentHex: "#6366F1",
+    summary:
+      "A portfolio project designing and implementing an e-commerce backend from scratch with Spring Boot + JPA. Built production-level infrastructure including Redis caching, Docker containerization, GitHub Actions CI, and Railway deployment.",
+    metrics: [
+      { value: "Redis", label: "Session & caching" },
+      { value: "Docker", label: "Containerized deploy" },
+      { value: "CI/CD", label: "GitHub Actions + Railway" },
+    ],
+    tech: ["Spring Boot", "Java", "JPA/Hibernate", "PostgreSQL", "Redis", "Docker", "GitHub Actions", "Railway", "Swagger"],
+    sections: [
+      {
+        title: "Project Overview",
+        items: [
+          "Designed and implemented all core e-commerce features as a Java backend developer job portfolio",
+          "Progressed step-by-step: user auth, product CRUD, order/payment flow, performance optimization, and error handling",
+          "API documentation and live testing available via Swagger UI",
+        ],
+      },
+      {
+        title: "Infrastructure / Deployment",
+        items: [
+          "Optimized Docker image size with multi-stage build (eclipse-temurin:21 base)",
+          "Unified local dev environment with docker-compose (Spring Boot + PostgreSQL + Redis)",
+          "GitHub Actions CI: automated build and test on every push to main",
+          "Deployed Spring Boot server, PostgreSQL, and Redis services independently on Railway",
+        ],
+      },
+      {
+        title: "Technical Details",
+        items: [
+          "Designed RESTful API with Spring Boot + Spring Data JPA / Hibernate",
+          "Used PostgreSQL as main DB with JPA entity design and relationship mapping",
+          "Applied Redis for session management and performance optimization (caching)",
+          "Automated API documentation with Swagger (springdoc-openapi)",
+          "Designed global exception handling and common response format",
+        ],
+      },
+      {
+        title: "Lessons Learned",
+        items: [
+          "Migrated from Spring MVC (used in production) to Spring Boot, deepening understanding of auto-configuration and embedded server",
+          "Gained hands-on experience building container-based dev environments with Docker and docker-compose",
+          "Experienced the full cloud deployment lifecycle (server + DB + cache) via Railway",
+          "Learned automated deployment pipeline design through GitHub Actions CI",
+        ],
+      },
+    ],
+    links: {
+      github: "https://github.com/DanDChoi/danshop",
+      demo: "https://danshop-production.up.railway.app/swagger-ui/index.html",
     },
   },
   {
