@@ -46,16 +46,34 @@
   },
   "career": {
     "title": "Career",
-    "award": "2023 Employee of the Year",
-    "company": "Exion Group Co., Ltd.",
-    "role": "Fashion E-commerce Platform WIZWID — Operations & Feature Development",
-    "period": "Oct 2022 - May 2025 (2 yrs 7 mos)",
-    "achievementsTitle": "Key Achievements",
-    "achievements": [
-      "Maintained and enhanced the full user flow including orders, payments, and product display",
-      "Developed practical features for BackOffice / PartnerOffice and improved operational efficiency",
-      "PostgreSQL slow query tuning, index optimization, and elimination of redundant queries",
-      "Delivered projects including MD Reviews, WIZpay (in-house payment), and bulk Excel processing"
+    "companies": [
+      {
+        "company": "Christian Dior Couture",
+        "dispatch": "Dispatched from MITMAS Co., Ltd.",
+        "role": "E-Commerce IT Support Specialist",
+        "period": "Jun 2026 - Present",
+        "achievementsTitle": "Key Responsibilities",
+        "achievements": [
+          "Supporting the operation of the e-commerce website and backend systems",
+          "Serving as the key IT point of contact for the Korea e-commerce team and external warehouse/logistics partners",
+          "Performing first-line technical review and troubleshooting when system issues arise",
+          "Creating incident tickets and collaborating with the global IT team to resolve issues",
+          "Communicating issue status and resolution progress with business teams"
+        ]
+      },
+      {
+        "company": "Exion Group Co., Ltd.",
+        "award": "2023 Employee of the Year",
+        "role": "Fashion E-commerce Platform WIZWID — Operations & Feature Development",
+        "period": "Oct 2022 - May 2025 (2 yrs 7 mos)",
+        "achievementsTitle": "Key Achievements",
+        "achievements": [
+          "Maintained and enhanced the full user flow including orders, payments, and product display",
+          "Developed practical features for BackOffice / PartnerOffice and improved operational efficiency",
+          "PostgreSQL slow query tuning, index optimization, and elimination of redundant queries",
+          "Delivered projects including MD Reviews, WIZpay (in-house payment), and bulk Excel processing"
+        ]
+      }
     ]
   },
   "projects": {
