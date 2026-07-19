@@ -46,16 +46,34 @@
   },
   "career": {
     "title": "Career",
-    "award": "2023 우수사원",
-    "company": "(주)엑시온그룹",
-    "role": "패션 이커머스 플랫폼 WIZWID 운영 및 기능 개선",
-    "period": "2022.10 - 2025.05 (2년 7개월)",
-    "achievementsTitle": "주요 성과",
-    "achievements": [
-      "주문·결제·상품 전시 등 사용자 흐름 전반 유지 및 고도화",
-      "BackOffice / PartnerOffice 실무 기능 개발 및 운영 편의성 향상",
-      "PostgreSQL 슬로우 쿼리 튜닝, 인덱스 최적화, 반복 쿼리 제거",
-      "MD 상품평 / 자체페이(WIZpay) / 대량 엑셀 처리 기능 등 프로젝트 수행"
+    "companies": [
+      {
+        "company": "Christian Dior Couture",
+        "dispatch": "(주)엠아이티마스 소속 파견",
+        "role": "E-Commerce IT Support Specialist",
+        "period": "2026.06 - 현재",
+        "achievementsTitle": "주요 업무",
+        "achievements": [
+          "이커머스 웹사이트 및 백엔드 시스템 운영 지원",
+          "한국 이커머스 팀 및 외부 물류(Warehouse) 파트너의 IT 주요 담당자 역할",
+          "시스템 이슈 발생 시 1차 기술 검토 및 Troubleshooting 수행",
+          "Incident 티켓 생성 및 글로벌 IT팀과 협업하여 문제 해결 진행",
+          "비즈니스 팀과 이슈 상황 및 해결 진행 상황 커뮤니케이션"
+        ]
+      },
+      {
+        "company": "(주)엑시온그룹",
+        "award": "2023 우수사원",
+        "role": "패션 이커머스 플랫폼 WIZWID 운영 및 기능 개선",
+        "period": "2022.10 - 2025.05 (2년 7개월)",
+        "achievementsTitle": "주요 성과",
+        "achievements": [
+          "주문·결제·상품 전시 등 사용자 흐름 전반 유지 및 고도화",
+          "BackOffice / PartnerOffice 실무 기능 개발 및 운영 편의성 향상",
+          "PostgreSQL 슬로우 쿼리 튜닝, 인덱스 최적화, 반복 쿼리 제거",
+          "MD 상품평 / 자체페이(WIZpay) / 대량 엑셀 처리 기능 등 프로젝트 수행"
+        ]
+      }
     ]
   },
   "projects": {
