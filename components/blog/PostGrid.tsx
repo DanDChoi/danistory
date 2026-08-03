@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { BlogPost } from "@/lib/blog";
 
 function getCategoryColor(category: string) {
@@ -42,11 +43,12 @@ export default function PostGrid({
                         href={basePath === "/blog" ? `/blog/${post.category}/${post.slug}` : `${basePath}/${post.slug}`}
                         className="group block bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-md hover:-translate-y-1 transition-all duration-200"
                     >
-                        <div className="w-full h-36 bg-gray-200 overflow-hidden">
-                            <img
+                        <div className="relative w-full h-36 bg-gray-200 overflow-hidden">
+                            <Image
                                 src={post.thumbnail}
                                 alt={post.title}
-                                className="w-full h-full object-cover"
+                                fill
+                                className="object-cover"
                             />
                         </div>
 

@@ -106,7 +106,7 @@ export default function SlowQueryChart({ locale }: { locale: string }) {
         chartRef.current = null;
       }
     };
-  }, [locale]);
+  }, [locale, data, e]);
 
   return (
     <div>
