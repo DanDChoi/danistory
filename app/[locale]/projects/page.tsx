@@ -49,29 +49,32 @@ export default function ProjectsPage() {
 
   const isEn = locale === "en";
 
-  const GROUPS = [
-    {
-      id: "wizwid",
-      label: "WORK EXPERIENCE",
-      company: "Axion Group · WIZWID",
-      period: "2022.10 – 2025.05",
-      slugs: ["slow-query", "wizpay", "md-review", "bo-po-improvement"],
-    },
-    {
-      id: "kosmo",
-      label: "TRAINING PROJECT",
-      company: isEn ? "Korea Software Institute (KOSMO)" : "한국소프트웨어 인재개발원 (KOSMO)",
-      period: "2021.11 – 2022.04",
-      slugs: ["togather", "order-system-db", "covid-sweepers"],
-    },
-    {
-      id: "side",
-      label: "SIDE PROJECT",
-      company: isEn ? "Personal Project" : "개인 프로젝트",
-      period: isEn ? "2025 – Present" : "2025 – 현재",
-      slugs: ["danistory", "danshop"],
-    },
-  ];
+  const GROUPS = useMemo(
+      () => [
+        {
+          id: "wizwid",
+          label: "WORK EXPERIENCE",
+          company: "Axion Group · WIZWID",
+          period: "2022.10 – 2025.05",
+          slugs: ["slow-query", "wizpay", "md-review", "bo-po-improvement"],
+        },
+        {
+          id: "kosmo",
+          label: "TRAINING PROJECT",
+          company: isEn ? "Korea Software Institute (KOSMO)" : "한국소프트웨어 인재개발원 (KOSMO)",
+          period: "2021.11 – 2022.04",
+          slugs: ["togather", "order-system-db", "covid-sweepers"],
+        },
+        {
+          id: "side",
+          label: "SIDE PROJECT",
+          company: isEn ? "Personal Project" : "개인 프로젝트",
+          period: isEn ? "2025 – Present" : "2025 – 현재",
+          slugs: ["danistory", "danshop"],
+        },
+      ],
+      [isEn]
+  );
 
   const [companyFilter, setCompanyFilter] = useState<string>("all");
   const [techFilter, setTechFilter] = useState<string[]>([]);
@@ -100,7 +103,7 @@ export default function ProjectsPage() {
             })
             .map((p) => p.slug)
     );
-  }, [companyFilter, techFilter, projects]);
+  }, [companyFilter, techFilter, projects, GROUPS]);
 
   const toggleTech = (tag: string) => {
     setTechFilter((prev) =>

@@ -18,7 +18,7 @@ import TogatherMVC from "../components/TogatherMVC";
 import OrderSystemERD from "../components/OrderSystemERD";
 import CovidSweepersArch from "../components/CovidSweepersArch";
 
-function ProjectVisuals({ slug, accentClass, locale }: { slug: string; accentClass: string; locale: string }) {
+function ProjectVisuals({ slug, locale }: { slug: string; locale: string }) {
     const card = "bg-gray-50 rounded-xl border border-gray-100 px-5 py-5 md:px-6 md:py-6";
     const label = "font-mono text-[10px] text-gray-400 tracking-widest mb-4";
 
@@ -290,7 +290,7 @@ export default function ProjectAccordionItem({ project, locale }: { project: Pro
                         <p className="font-mono text-[10px] text-gray-400 tracking-widest mb-2.5">
                             VISUALS
                         </p>
-                        <ProjectVisuals slug={project.slug} accentClass={project.accentClass} locale={locale} />
+                        <ProjectVisuals slug={project.slug} locale={locale} />
                     </div>
 
                     {/* 상세 섹션 */}
